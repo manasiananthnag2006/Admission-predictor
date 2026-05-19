@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global University Admission Predictor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Global University Admission Predictor</h1>
+
+  <p class="subtitle">
+    Predict your chances of studying abroad
+  </p>
+
+  <div class="form">
+
+    <label>CGPA</label>
+    <input type="number" id="cgpa" placeholder="Enter CGPA">
+
+    <label>IELTS Score</label>
+    <input type="number" id="ielts" placeholder="Enter IELTS Score">
+
+    <label>GRE Score</label>
+    <input type="number" id="gre" placeholder="Enter GRE Score">
+
+    <label>Work Experience</label>
+    <input type="number" id="work" placeholder="Years of Experience">
+
+    <label>Preferred Country</label>
+    <select id="country">
+      <option>USA</option>
+      <option>Canada</option>
+      <option>UK</option>
+      <option>Australia</option>
+    </select>
+
+    <button onclick="predictAdmission()">
+      Predict Admission Chances
+    </button>
+
+  </div>
+
+  <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
